@@ -1,0 +1,6 @@
+{
+  "name": "Neon Strike: Cyber Air Hockey",
+  "description": "High-octane neon cyber air hockey game supporting 1 Player vs intelligent AI or 2 Players local head-to-head, featuring procedural synth music, electrifying power-ups, and responsive physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
